@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acropolis Blockchain Club</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <img src="logo.png" alt="Acropolis Blockchain Club">
+        <span>Acropolis Blockchain Club</span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#events" class="nav-link">Events</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#team" class="nav-link">Team</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            <span class="gradient-text">Acropolis</span><br>
+            Blockchain Club
+          </h1>
+          <p class="hero-subtitle">Acropolis Institute of Technology's premier blockchain community. Empowering students through Web3 education, innovation, and networking.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="scrollToSection('contact')">
+              <span>Join Community</span>
+              <i class="fas fa-arrow-right"></i>
+            </button>
+            <button class="btn btn-outline" onclick="scrollToSection('about')">
+              <span>Learn More</span>
+            </button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="blockchain-cube">
+            <div class="cube-face front"></div>
+            <div class="cube-face back"></div>
+            <div class="cube-face right"></div>
+            <div class="cube-face left"></div>
+            <div class="cube-face top"></div>
+            <div class="cube-face bottom"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">What We Do</h2>
+        <p class="section-subtitle">Building the future of blockchain technology at AIT</p>
+      </div>
+      <div class="features-grid" id="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>Education</h3>
+          <p>Learn blockchain fundamentals, smart contracts, and Web3 development through workshops and seminars.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Development</h3>
+          <p>Build real-world blockchain projects and DApps with guidance from experienced mentors.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Community</h3>
+          <p>Connect with like-minded students and industry professionals in the blockchain space.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS SECTION -->
+  <section class="events" id="events">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Our Events</h2>
+        <div class="event-tabs">
+          <button class="tab-btn active" onclick="showEvents('past')">Past Events</button>
+          <button class="tab-btn" onclick="showEvents('upcoming')">Upcoming</button>
+        </div>
+      </div>
+      <div class="events-grid" id="events-grid">
+        <!-- Past Events -->
+        <div class="event-card">
+          <div class="event-date">
+            <span class="month">DEC</span>
+            <span class="day">15</span>
+          </div>
+          <div class="event-content">
+            <h3>Web 3 Wave</h3>
+            <p>Exploring the future of decentralized web technologies and blockchain innovation</p>
+            <div class="event-meta">
+              <span><i class="fas fa-map-marker-alt"></i> AITR Main Auditorium</span>
+              <span><i class="fas fa-clock"></i> 6:00 PM</span>
+              <span><i class="fas fa-users"></i> 150+</span>
+            </div>
+            <div class="event-buttons">
+              <button class="event-btn" onclick="openEventModal('web3wave')">View Details</button>
+              <button class="event-btn" onclick="openPhotosModal('web3wave')">View Photos</button>
+            </div>
+          </div>
+          <div class="event-status completed">Completed</div>
+        </div>
+        
+        <div class="event-card">
+          <div class="event-date">
+            <span class="month">NOV</span>
+            <span class="day">28</span>
+          </div>
+          <div class="event-content">
+            <h3>Block-a-thon</h3>
+            <p>48-hour blockchain hackathon with industry mentors and exciting prizes</p>
+            <div class="event-meta">
+              <span><i class="fas fa-map-marker-alt"></i> AIT Innovation Center</span>
+              <span><i class="fas fa-clock"></i> All Weekend</span>
+              <span><i class="fas fa-users"></i> 80+</span>
+            </div>
+            <div class="event-buttons">
+              <button class="event-btn" onclick="openEventModal('blockathon')">View Details</button>
+              <button class="event-btn" onclick="openPhotosModal('blockathon')">View Photos</button>
+            </div>
+          </div>
+          <div class="event-status completed">Completed</div>
+        </div>
+        
+        <div class="event-card">
+          <div class="event-date">
+            <span class="month">OCT</span>
+            <span class="day">12</span>
+          </div>
+          <div class="event-content">
+            <h3>Web-3-verse</h3>
+            <p>Deep dive into the metaverse, NFTs, and Web3 ecosystem fundamentals</p>
+            <div class="event-meta">
+              <span><i class="fas fa-map-marker-alt"></i> AIT Tech Hub</span>
+              <span><i class="fas fa-clock"></i> 4:00 PM</span>
+              <span><i class="fas fa-users"></i> 120+</span>
+            </div>
+            <div class="event-buttons">
+              <button class="event-btn" onclick="openEventModal('web3verse')">View Details</button>
+              <button class="event-btn" onclick="openPhotosModal('web3verse')">View Photos</button>
+            </div>
+          </div>
+          <div class="event-status completed">Completed</div>
+        </div>
+        
+        <!-- Upcoming Events -->
+        <div class="event-card">
+          <div class="event-date">
+            <span class="month">MAR</span>
+            <span class="day">15</span>
+          </div>
+          <div class="event-content">
+            <h3>Blockchain Career Fair</h3>
+            <p>Connect with top blockchain companies and explore career opportunities</p>
+            <div class="event-meta">
+              <span><i class="fas fa-map-marker-alt"></i> AIT Campus</span>
+              <span><i class="fas fa-clock"></i> 10:00 AM</span>
+              <span><i class="fas fa-users"></i> Register Now</span>
+            </div>
+            <div class="event-buttons">
+              <button class="event-btn" onclick="openEventModal('careerfair')">View Details</button>
+              <button class="event-btn upcoming-btn" onclick="alert('Event coming soon!')">Coming Soon</button>
+            </div>
+          </div>
+          <div class="event-status upcoming">Upcoming</div>
+        </div>
+        
+        <div class="event-card">
+          <div class="event-date">
+            <span class="month">APR</span>
+            <span class="day">22</span>
+          </div>
+          <div class="event-content">
+            <h3>DeFi Workshop</h3>
+            <p>Learn about decentralized finance protocols and yield farming strategies</p>
+            <div class="event-meta">
+              <span><i class="fas fa-map-marker-alt"></i> AIT Lab Complex</span>
+              <span><i class="fas fa-clock"></i> 3:00 PM</span>
+              <span><i class="fas fa-users"></i> Register Now</span>
+            </div>
+            <div class="event-buttons">
+              <button class="event-btn" onclick="openEventModal('defiworkshop')">View Details</button>
+              <button class="event-btn upcoming-btn" onclick="alert('Event coming soon!')">Coming Soon</button>
+            </div>
+          </div>
+          <div class="event-status upcoming">Upcoming</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Event Gallery</h2>
+        <p class="section-subtitle">Capturing moments from our blockchain events</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" onclick="openImageModal('event/web3.png', 'Web 3 Wave Event')">
+          <img src="event/web3.png" alt="Web 3 Wave">
+          <div class="gallery-overlay">
+            <h4>Web 3 Wave</h4>
+            <p>December 2023</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openImageModal('event/block.png', 'Block-a-thon Event')">
+          <img src="event/block.png" alt="Block-a-thon">
+          <div class="gallery-overlay">
+            <h4>Block-a-thon</h4>
+            <p>November 2023</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openImageModal('event/verse.png', 'Web-3-verse Event')">
+          <img src="event/verse.png" alt="Web-3-verse">
+          <div class="gallery-overlay">
+            <h4>Web-3-verse</h4>
+            <p>October 2023</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openImageModal('event/verse1.png', 'Event Highlights')">
+          <img src="event/verse1.png" alt="Event Highlights">
+          <div class="gallery-overlay">
+            <h4>Event Highlights</h4>
+            <p>Various Events</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openImageModal('event/verse2.png', 'Workshop Sessions')">
+          <img src="event/verse2.png" alt="Workshop Sessions">
+          <div class="gallery-overlay">
+            <h4>Workshop Sessions</h4>
+            <p>Learning & Development</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openImageModal('event/verse3.png', 'Community Meetups')">
+          <img src="event/verse3.png" alt="Community Meetups">
+          <div class="gallery-overlay">
+            <h4>Community Meetups</h4>
+            <p>Networking Events</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openImageModal('event/block1.png', 'Hackathon Activities')">
+          <img src="event/block1.png" alt="Hackathon Activities">
+          <div class="gallery-overlay">
+            <h4>Hackathon Activities</h4>
+            <p>Coding & Innovation</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM SECTION -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Meet Our Team</h2>
+        <p class="section-subtitle">The awesome people who make this club happen</p>
+        <button class="btn btn-primary" onclick="alert('Complete team directory coming soon!')" style="margin-top: 20px;">
+          <span>View All Members</span>
+          <i class="fas fa-users"></i>
+        </button>
+      </div>
+      <div class="team-grid" id="team-grid">
+        <div class="team-member">
+          <div class="member-avatar">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3>Saurbhi didi </h3>
+          <p>President</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="team-member">
+          <div class="member-avatar">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3>parth nagar</h3>
+          <p>Vice President</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER SECTION -->
+  <section class="founder" id="founder">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Meet Our Founders</h2>
+        <p class="section-subtitle">The visionaries behind Acropolis Blockchain Club</p>
+      </div>
+      <div class="founders-grid">
+        <div class="founder-card">
+          <div class="founder-avatar">
+            <img src="founder/batuk.png" alt="Batuk Sharma">
+          </div>
+          <h3>Batuk Sharma</h3>
+          <p class="founder-title">Founder</p>
+          <div class="founder-social">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="founder-card">
+          <div class="founder-avatar">
+            <img src="founder/sandesh.png" alt="Sandesh Ratnawat">
+          </div>
+          <h3>Sandesh Ratnawat</h3>
+          <p class="founder-title">Co-Founder</p>
+          <div class="founder-social">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="founder-card">
+          <div class="founder-avatar">
+            <img src="founder/shrajik.png" alt="Shrajik Patil">
+          </div>
+          <h3>Shrajik Patil</h3>
+          <p class="founder-title">Co-Founder</p>
+          <div class="founder-social">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="founder-card">
+          <div class="founder-avatar">
+            <img src="founder/shivangi.png" alt="Shivangi Savita">
+          </div>
+          <h3>Shivangi Savita</h3>
+          <p class="founder-title">Co-Founder</p>
+          <div class="founder-social">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-content">
+        <div class="contact-info">
+          <h2>Want to Join Us?</h2>
+          <p>We'd love to have you! Reach out and let's chat about blockchain</p>
+          <div class="contact-methods">
+            <a href="mailto:blockchain@ait.edu" class="contact-method">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email Us</h4>
+                <p>blockchain@ait.edu</p>
+              </div>
+            </a>
+            <a href="#" class="contact-method">
+              <i class="fab fa-discord"></i>
+              <div>
+                <h4>Discord</h4>
+                <p>Join our community</p>
+              </div>
+            </a>
+            <a href="#" class="contact-method">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Location</h4>
+                <p>AITR Campus</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your Name" required>
+              <label for="name">Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Your Email" required>
+              <label for="email">Email</label>
+            </div>
+            <div class="form-group">
+              <select id="experience" required>
+                <option value="">Experience Level</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+              <label for="experience">Experience</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" rows="4" placeholder="Tell us about your interest in blockchain" required></textarea>
+              <label for="message">Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENT MODAL -->
+  <div id="eventModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeEventModal()">&times;</span>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="logo.png" alt="Acropolis Blockchain Club">
+            Acropolis Blockchain Club
+          </div>
+          <p>Empowering the next generation of blockchain innovators at Acropolis Institute of Technology.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-discord"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#team">Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Learning Materials</a></li>
+            <li><a href="#">Project Gallery</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2024</span> Acropolis Blockchain Club. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
